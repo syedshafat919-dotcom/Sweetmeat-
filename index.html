@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Birthday wish for Mowry</title>
+<style>
+body{margin:0;background:linear-gradient(#1a052e,#3b0f4f);color:white;font-family:Arial;text-align:center;overflow:hidden}
+.page{display:none;min-height:100vh;padding:20px;box-sizing:border-box}
+.active{display:block}
+.chat{text-align:left;margin-top:150px}
+.msg{background:#111;display:inline-block;padding:11px 15px;border-radius:18px;margin:5px 0;font-size:18px;animation:pop .5s}
+@keyframes pop{from{opacity:0;transform:translateY(10px)}}
+button{background:#ff7eb6;color:white;border:0;padding:14px 42px;border-radius:30px;font-size:20px;margin-top:25px}
+.env{background:white;width:300px;height:190px;margin:170px auto 10px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:65px}
+.letter{background:white;color:black;padding:25px;border-radius:15px;text-align:left;line-height:1.6;margin-top:50px}
+.galaxy{width:280px;height:280px;margin:130px auto 20px;border-radius:50%;background:radial-gradient(circle,#ff7eb6,#7b2ff7,#12002b);display:flex;align-items:center;justify-content:center;font-size:70px;animation:spin 12s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+</style>
+</head>
+<body>
+
+<div id="p1" class="page active">
+<h2>Birthday wish for Mowry ❤️</h2>
+<div class="chat">
+<div class="msg">Heyy Mowry ❤️</div><br>
+<div class="msg">Happy Birthday 🎂</div><br>
+<div class="msg">I have a gift for you 😍</div><br>
+<button onclick="go(2)">Tap 🎁</button>
+</div>
+</div>
+
+<div id="p2" class="page">
+<div class="env">💌</div>
+<p>open it, beautiful</p>
+<button onclick="go(3)">Tap</button>
+</div>
+
+<div id="p3" class="page">
+<div class="letter">
+<h3>Happy Birthday, Mowry 🎂❤️</h3>
+<p>On your special day, I just want you to know how much you mean to me. Your smile makes my worst days better, and your presence makes everything feel complete.</p>
+<p>I hope this year brings you all the happiness, love, and success you deserve. May all your dreams come true, and may I always be beside you in every moment of your life.</p>
+<p>Happy Birthday, my love ❤️✨</p>
+</div>
+<button onclick="go(4)">Tap</button>
+</div>
+
+<div id="p4" class="page">
+<div class="galaxy">✨🌌✨</div>
+<h2>Happy Birthday Mowry ❤️</h2>
+<p>এখানে তোমাদের ছবি আসবে</p>
+</div>
+
+<script>
+function go(n){
+document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+document.getElementById('p'+n).classList.add('active');
+}
+</script>
+</body>
+</html>
